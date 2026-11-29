@@ -17,9 +17,7 @@ export async function trackEvent(
   void _incrementPublicCounter
   if (!hasConsent() || typeof window === "undefined") return
 
-  const posthogKey =
-    process.env.NEXT_PUBLIC_POSTHOG_KEY ||
-    process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
+  const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY
 
   if (posthogKey) {
     posthog.capture(eventName, properties)
@@ -38,9 +36,7 @@ export function captureException(
 
   if (!hasConsent() || typeof window === "undefined") return
 
-  const posthogKey =
-    process.env.NEXT_PUBLIC_POSTHOG_KEY ||
-    process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
+  const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY
 
   if (posthogKey) {
     posthog.captureException(error, context)

@@ -14,8 +14,7 @@ const isNonProdDeployment =
   (Boolean(process.env.CF_PAGES_BRANCH) &&
     process.env.CF_PAGES_BRANCH !== "main") ||
   (Boolean(process.env.NEXT_PUBLIC_CF_PAGES_BRANCH) &&
-    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH !== "main") ||
-  (Boolean(process.env.VERCEL_ENV) && process.env.VERCEL_ENV !== "production");
+    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH !== "main");
 
 const csp = buildCsp({ isProd: true });
 

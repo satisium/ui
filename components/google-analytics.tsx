@@ -8,14 +8,11 @@ const isProductionEnv =
   (!process.env.NEXT_PUBLIC_APP_ENV ||
     process.env.NEXT_PUBLIC_APP_ENV === "production") &&
   (!process.env.NEXT_PUBLIC_CF_PAGES_BRANCH ||
-    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH === "main") &&
-  (!process.env.NEXT_PUBLIC_VERCEL_ENV ||
-    process.env.NEXT_PUBLIC_VERCEL_ENV === "production")
+    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH === "main")
 
 export function GoogleAnalytics() {
   const { status } = useConsent()
-  const gaId =
-    process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID || process.env.NEXT_PUBLIC_GA_ID
+  const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
 
   useEffect(() => {
     if (typeof window === "undefined") return
