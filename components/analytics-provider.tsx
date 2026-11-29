@@ -10,17 +10,13 @@ const isProductionEnv =
   (!process.env.NEXT_PUBLIC_APP_ENV ||
     process.env.NEXT_PUBLIC_APP_ENV === "production") &&
   (!process.env.NEXT_PUBLIC_CF_PAGES_BRANCH ||
-    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH === "main") &&
-  (!process.env.NEXT_PUBLIC_VERCEL_ENV ||
-    process.env.NEXT_PUBLIC_VERCEL_ENV === "production")
+    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH === "main")
 
 export function CSPostHogProvider({ children }: { children: React.ReactNode }) {
   const { status } = useConsent()
 
   useEffect(() => {
-    const posthogKey =
-      process.env.NEXT_PUBLIC_POSTHOG_KEY ||
-      process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
+    const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY
 
     if (status === "accepted" && isProductionEnv && posthogKey) {
       posthog.init(posthogKey, {

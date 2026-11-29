@@ -6,6 +6,11 @@ import withBundleAnalyzer from "@next/bundle-analyzer"
 const config = {
   output: "export",
   reactStrictMode: true,
+  env: {
+    ...(process.env.CF_PAGES_BRANCH
+      ? { NEXT_PUBLIC_CF_PAGES_BRANCH: process.env.CF_PAGES_BRANCH }
+      : {}),
+  },
   images: {
     unoptimized: true,
     remotePatterns: [
