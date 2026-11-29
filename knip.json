@@ -1,0 +1,33 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "entry": [
+    "app/**/*.{ts,tsx}",
+    "scripts/**/*.{mjs,ts}"
+  ],
+  "project": [
+    "app/**/*.{ts,tsx}",
+    "components/**/*.{ts,tsx}",
+    "hooks/**/*.{ts,tsx}",
+    "lib/**/*.{ts,tsx,mjs}",
+    "scripts/**/*.{mjs,ts}",
+    "store/**/*.{ts,tsx}"
+  ],
+  "ignore": [
+    "components/ui/**",
+    "components/home/site-footer.tsx"
+  ],
+  "ignoreDependencies": [
+    "@eslint/eslintrc",
+    "@react-three/drei",
+    "@tailwindcss/typography",
+    "postcss-load-config",
+    "react-resizable-panels",
+    "rough-notation",
+    "tailwindcss",
+    "tw-animate-css"
+  ],
+  "rules": {
+    "exports": "off",
+    "types": "off"
+  }
+}
