@@ -19,7 +19,6 @@ import PostHogPageView from "@/components/posthog-pageview"
 import { CommandMenuDialog } from "@/components/layout/command-menu"
 import { source } from "@/lib/source"
 import { ViewportBlocker } from "@/components/viewport-blocker"
-import { LegalFooter } from "@/components/legal-footer"
 import WebVitals from "@/components/web-vitals"
 import { GoogleAnalytics } from "@/components/google-analytics"
 
@@ -260,7 +259,6 @@ export default function RootLayout({
               <ViewportBlocker />
 
               {children}
-              <LegalFooter />
               <CommandMenuDialog docsTree={source.pageTree} />
             </ThemeProvider>
             <ConsentBanner />

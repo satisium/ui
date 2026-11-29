@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import Link from "next/link"
-import { CookiePreferencesButton } from "@/components/legal-footer"
+import { CookiePreferencesButton } from "@/components/cookie-preferences-button"
 
 export const dynamic = "force-static"
 

@@ -134,7 +134,7 @@ export function ComponentPreviewer({
   const handleReload = () => {
     if (activeDemo.renderMode === "iframe") {
       const iframe = document.getElementById(
-        `satisium-iframe-${activeDemo.key}`
+        `satis-iframe-${activeDemo.key}`
       ) as HTMLIFrameElement
 
       if (iframe?.contentWindow) {
