@@ -21,32 +21,45 @@ import { switchThemeWithTransition } from "@/lib/theme-transition"
 import { AUTHOR } from "@/lib/social-links"
 
 export const SidebarFooter = () => {
-  return (
-    <div className="flex w-full gap-2">
-      <div className="flex-1">
-        <ThemeSwitcher />
-      </div>
+  const sponsorEnabled = process.env.NEXT_PUBLIC_SPONSOR_ENABLED === "true"
 
-      <TooltipProvider delayDuration={100}>
-        <Tooltip>
-          <TooltipTrigger asChild>
-          <Link
-            href={AUTHOR.x}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group flex size-10 flex-shrink-0 items-center justify-center rounded-[12px] bg-background text-muted-foreground backdrop-blur-md transition-all hover:bg-accent hover:text-foreground focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:outline-none"
-          >
-              <HugeiconsIcon
-                icon={NewTwitterIcon}
-                className="size-3.5 fill-current transition-transform duration-300 group-hover:scale-110"
-              />
-            </Link>
-          </TooltipTrigger>
-          <TooltipContent side="top" sideOffset={12} className="text-xs">
-            Connect with me on X
-          </TooltipContent>
-        </Tooltip>
-      </TooltipProvider>
+  return (
+    <div className="flex w-full flex-col gap-2">
+      {sponsorEnabled && (
+        <div
+          data-slot="sponsor"
+          className="rounded-[12px] border border-border/60 bg-background/60 px-3 py-2 text-xs text-muted-foreground"
+        >
+          <span className="font-medium text-foreground">Sponsored</span>
+          <span className="ml-1.5">Partner slot available</span>
+        </div>
+      )}
+      <div className="flex w-full gap-2">
+        <div className="flex-1">
+          <ThemeSwitcher />
+        </div>
+
+        <TooltipProvider delayDuration={100}>
+          <Tooltip>
+            <TooltipTrigger asChild>
+              <Link
+                href={AUTHOR.x}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group flex size-10 flex-shrink-0 items-center justify-center rounded-[12px] bg-background text-muted-foreground backdrop-blur-md transition-all hover:bg-accent hover:text-foreground focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:outline-none"
+              >
+                <HugeiconsIcon
+                  icon={NewTwitterIcon}
+                  className="size-3.5 fill-current transition-transform duration-300 group-hover:scale-110"
+                />
+              </Link>
+            </TooltipTrigger>
+            <TooltipContent side="top" sideOffset={12} className="text-xs">
+              Connect with me on X
+            </TooltipContent>
+          </Tooltip>
+        </TooltipProvider>
+      </div>
     </div>
   )
 }

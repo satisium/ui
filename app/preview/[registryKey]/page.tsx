@@ -1,5 +1,6 @@
 import { CodeFile } from "@/components/code-block/types"
 import { FullscreenToolbox } from "@/components/previewer/fullscreen-toolbox"
+import { PreviewErrorBoundary } from "@/components/previewer/preview-error-boundary"
 import { registry } from "@/registry/index"
 import { notFound, redirect } from "next/navigation"
 
@@ -39,7 +40,9 @@ export default async function DynamicPreviewPage(props: {
       />
 
       <div className="relative flex h-full w-full items-center justify-center">
-        <ComponentToRender />
+        <PreviewErrorBoundary resetKey={params.registryKey}>
+          <ComponentToRender />
+        </PreviewErrorBoundary>
       </div>
     </main>
   )

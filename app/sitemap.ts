@@ -2,6 +2,8 @@ import { MetadataRoute } from "next"
 import { source } from "@/lib/source"
 import { SITE_URL } from "@/lib/config"
 
+export const dynamic = "force-static"
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = SITE_URL
 

@@ -5,7 +5,7 @@ import { Loading02Icon } from "@hugeicons/core-free-icons"
 import { HugeiconsIcon } from "@hugeicons/react"
 
 const videoUrl =
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/2.mp4"
+  "https://assets.satisium.com/ui/demos/components/videos/2.mp4"
 
 export default function VelocityStripsVideoDemo() {
   return (

@@ -4,6 +4,7 @@ import { cn } from "@/lib/utils"
 import { trackEvent } from "@/lib/analytics"
 import { useCommandStore } from "@/store/use-command-store"
 import type * as PageTree from "fumadocs-core/page-tree"
+import { useDocsSearch } from "fumadocs-core/search/client"
 import { useTheme } from "next-themes"
 import { useRouter } from "next/navigation"
 import * as React from "react"
@@ -238,33 +239,37 @@ export function CommandMenuDialog({ docsTree }: { docsTree?: PageTree.Root }) {
     }
   }, [isOpen])
 
+  const {
+    setSearch: setStaticSearch,
+    query: staticSearchQuery,
+  } = useDocsSearch({
+    type: "static",
+    from: "/api/search",
+    delayMs: 200,
+  })
+
   React.useEffect(() => {
-    if (!query) {
+    setStaticSearch(query)
+  }, [query, setStaticSearch])
+
+  React.useEffect(() => {
+    setIsLoading(staticSearchQuery.isLoading)
+    if (!query || staticSearchQuery.data === "empty" || !staticSearchQuery.data) {
       setApiResults([])
       return
     }
-    const timer = setTimeout(async () => {
-      setIsLoading(true)
-      try {
-        const res = await fetch(
-          `/api/search?query=${encodeURIComponent(query)}`
-        )
-        if (res.ok) {
-          const data = await res.json()
-          setApiResults(data)
-
-          if (data.length === 0) {
-            trackEvent("search_zero_results", { query: query.toLowerCase() })
-          }
-        }
-      } catch (error) {
-        logger.error("Search failed", error)
-      } finally {
-        setIsLoading(false)
-      }
-    }, 200)
-    return () => clearTimeout(timer)
-  }, [query])
+    const mapped: ApiSearchResult[] = staticSearchQuery.data.map((item) => ({
+      id: item.id,
+      title: item.type === "page" ? item.content : undefined,
+      url: item.url,
+      type: item.type,
+      content: item.content,
+    }))
+    setApiResults(mapped)
+    if (mapped.length === 0) {
+      trackEvent("search_zero_results", { query: query.toLowerCase() })
+    }
+  }, [query, staticSearchQuery.data, staticSearchQuery.isLoading])
 
   const staticItems = React.useMemo<StaticItem[]>(() => {
     const items: StaticItem[] = []

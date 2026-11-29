@@ -5,7 +5,7 @@ import { Loading02Icon } from "@hugeicons/core-free-icons"
 import { HugeiconsIcon } from "@hugeicons/react"
 
 const imageUrl =
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/2.webp"
+  "https://assets.satisium.com/ui/demos/components/images/stock/2.webp"
 
 export default function VelocityStripsImageDemo() {
   return (
@@ -43,7 +43,7 @@ import { Loading02Icon } from "@hugeicons/core-free-icons"
 import { HugeiconsIcon } from "@hugeicons/react"
 
 const videoUrl =
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/1.mp4"
+  "https://assets.satisium.com/ui/demos/components/videos/1.mp4"
 
 export default function VelocityStripsVideoDemo() {
   return (

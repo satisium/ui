@@ -4,7 +4,7 @@ import { HugeiconsIcon } from "@hugeicons/react"
 
 export default function LiquidMarbleVideoDemo() {
   const videoUrl =
-    "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/1.mp4"
+    "https://assets.satisium.com/ui/demos/components/videos/1.mp4"
 
   return (
     <main className="flex h-screen w-full items-center justify-center bg-background p-4 sm:p-8">

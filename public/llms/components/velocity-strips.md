@@ -231,7 +231,7 @@ export default function ExamplePage() {
   return (
     <div className="relative aspect-video w-full max-w-4xl overflow-hidden rounded-xl border">
       <VelocityStrips
-        mediaUrl="https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/images/velocity-strips.webp"
+        mediaUrl="https://assets.satisium.com/ui/previews/components/images/velocity-strips.webp"
         mediaType="image"
         slices={20}
         hoverRadius={0.4}
@@ -247,5 +247,5 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/2.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/1.mp4
+- https://assets.satisium.com/ui/demos/components/images/stock/2.webp
+- https://assets.satisium.com/ui/demos/components/videos/1.mp4

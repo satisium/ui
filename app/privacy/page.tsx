@@ -8,7 +8,7 @@ export async function generateMetadata(): Promise<Metadata> {
   const page = source.getPage(["getting-started", "privacy"])
   if (!page) return {}
 
-  const ogUrl = `/api/og?title=${encodeURIComponent("Privacy Policy")}&label=LEGAL`
+  const ogUrl = "/og.png"
 
   return {
     title: page.data.title,

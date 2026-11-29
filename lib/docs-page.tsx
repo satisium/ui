@@ -21,7 +21,7 @@ export const getLastModifiedTime = cache(async (
     return cached.value
   }
 
-  if (process.env.NODE_ENV === "development") {
+  if (process.env.NODE_ENV === "development" || !process.env.GIT_TOKEN) {
     return null
   }
 
@@ -30,7 +30,7 @@ export const getLastModifiedTime = cache(async (
       owner,
       repo,
       path: `content/docs/${pagePath}`,
-      token: process.env.GIT_TOKEN ? `Bearer ${process.env.GIT_TOKEN}` : undefined,
+      token: `Bearer ${process.env.GIT_TOKEN}`,
     })
 
     const formatted = time

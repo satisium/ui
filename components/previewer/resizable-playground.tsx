@@ -5,6 +5,7 @@ import { HugeiconsIcon } from "@hugeicons/react"
 import { motion } from "motion/react"
 import { useCallback, useEffect, useRef, useState } from "react"
 import { DemoData } from "./component-preview"
+import { PreviewErrorBoundary } from "./preview-error-boundary"
 import { cn } from "@/lib/utils"
 // ✨ IMPORT SHADCN SCROLL AREA
 import { ScrollArea, ScrollBar } from "@/components/ui/scroll-area"
@@ -121,7 +122,9 @@ export function ResizablePlayground({
             */}
             <div className="grid min-h-full min-w-full grid-cols-1 grid-rows-[minmax(100%,max-content)]">
               <div className="flex h-full w-full flex-col items-center justify-center">
-                {activeDemo?.component}
+                <PreviewErrorBoundary resetKey={activeDemo?.key}>
+                  {activeDemo?.component}
+                </PreviewErrorBoundary>
               </div>
             </div>
             {/* Force a beautiful, minimal vertical scrollbar overlay */}

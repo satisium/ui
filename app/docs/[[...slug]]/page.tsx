@@ -63,7 +63,7 @@ export async function generateMetadata(props: {
     ? urlCategory.replace(/-/g, " ").toUpperCase()
     : "DOCUMENTATION"
 
-  const ogUrl = `/api/og?title=${encodeURIComponent(page.data.title)}&label=${encodeURIComponent(dynamicLabel)}`
+  const ogUrl = "/og.png"
 
   return {
     title: page.data.title,

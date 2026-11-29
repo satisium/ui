@@ -4,10 +4,16 @@ import withBundleAnalyzer from "@next/bundle-analyzer"
 
 /** @type {import('next').NextConfig} */
 const config = {
+  output: "export",
   reactStrictMode: true,
   images: {
     unoptimized: true,
     remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "assets.satisium.com",
+        pathname: "/**",
+      },
       {
         protocol: "https",
         hostname: "images.unsplash.com",
@@ -30,83 +36,7 @@ const config = {
         protocol: "https",
         hostname: "github.com",
       },
-      {
-        protocol: "https",
-        hostname: "cdn.jsdelivr.net",
-        pathname: "/**",
-      },
     ],
-  },
-  async redirects() {
-    return [
-      {
-        source: "/changelog",
-        destination: "/docs/getting-started/changelog",
-        permanent: true,
-      },
-    ]
-  },
-  async rewrites() {
-    return [
-      {
-        source: "/ingest/static/:path*",
-        destination: "https://us-assets.i.posthog.com/static/:path*",
-      },
-      {
-        source: "/ingest/:path*",
-        destination: "https://us.i.posthog.com/:path*",
-      },
-      {
-        source: "/ingest/decide",
-        destination: "https://us.i.posthog.com/decide",
-      },
-    ]
-  },
-  async headers() {
-    const securityHeaders = [
-      { key: "X-Content-Type-Options", value: "nosniff" },
-      { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-      { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
-      {
-        key: "Content-Security-Policy",
-        value: "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data: https:; media-src 'self' https://cdn.jsdelivr.net; connect-src 'self' https://us.i.posthog.com https://us-assets.i.posthog.com https://api.github.com https://cdn.jsdelivr.net; frame-ancestors 'self'; base-uri 'self'; form-action 'self';",
-      },
-    ]
-
-    return [
-      ...securityHeaders.map((header) => ({
-        source: "/:path*",
-        headers: [header],
-      })),
-      {
-        source: "/api/:path*",
-        headers: [
-          { key: "X-Robots-Tag", value: "noindex" },
-          ...securityHeaders,
-        ],
-      },
-      {
-        source: "/test/:path*",
-        headers: [
-          { key: "X-Robots-Tag", value: "noindex" },
-          ...securityHeaders,
-        ],
-      },
-      {
-        source: "/embed/:path*",
-        headers: [
-          { key: "X-Robots-Tag", value: "noindex" },
-          ...securityHeaders,
-        ],
-      },
-      {
-        source: "/preview/:path*",
-        headers: [
-          { key: "X-Robots-Tag", value: "noindex" },
-          ...securityHeaders,
-        ],
-      },
-    ]
   },
 }
 

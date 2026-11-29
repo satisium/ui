@@ -19,8 +19,7 @@ import PostHogPageView from "@/components/posthog-pageview"
 import { CommandMenuDialog } from "@/components/layout/command-menu"
 import { source } from "@/lib/source"
 import { ViewportBlocker } from "@/components/viewport-blocker"
-
-import { Analytics } from "@vercel/analytics/next"
+import { LegalFooter } from "@/components/legal-footer"
 import WebVitals from "@/components/web-vitals"
 import { GoogleAnalytics } from "@/components/google-analytics"
 
@@ -54,7 +53,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
     template: "%s | Satisium UI",
-    default: "Satisium UI | Animated component library for design engineers",
+    default: "Satisium UI | Animated components for design engineers",
   },
   description:
     "Animated component library for design engineers. Built with Tailwind v4, Framer Motion and GSAP for Shadcn UI.",
@@ -90,7 +89,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     images: [
       {
-        url: "/api/og?title=Animated component library for design engineers",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Satisium UI",
@@ -99,13 +98,13 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Satisium UI | Animated component library for design engineers",
+    title: "Satisium UI | Animated components for design engineers",
     description:
       "Animated component library for design engineers. Built with Tailwind v4, Framer Motion and GSAP for Shadcn UI.",
     creator: TWITTER_CREATOR,
     images: [
       {
-        url: "/api/og?title=Animated component library for design engineers",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Satisium UI",
@@ -199,8 +198,8 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              name: "Satisium UI",
-              url: SITE_URL,
+              name: "The Satisium Umbrella",
+              url: "https://satisium.com",
               sameAs: ORGANIZATION_SAME_AS,
               logo: {
                 "@type": "ImageObject",
@@ -256,12 +255,12 @@ export default function RootLayout({
               <PostHogPageView />
               <WebVitals />
             </Suspense>
-            <Analytics />
             <GoogleAnalytics />
             <ThemeProvider>
               <ViewportBlocker />
 
               {children}
+              <LegalFooter />
               <CommandMenuDialog docsTree={source.pageTree} />
             </ThemeProvider>
             <ConsentBanner />
