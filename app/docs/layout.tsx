@@ -16,7 +16,7 @@ export const metadata: Metadata = {
       "Animated component library for design engineers. Built with Tailwind v4, Framer Motion and GSAP for Shadcn UI.",
     images: [
       {
-        url: "/api/og?title=Documentation",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Satisium UI Documentation",
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     creator: TWITTER_CREATOR,
     images: [
       {
-        url: "/api/og?title=Documentation",
+        url: "/og.png",
         width: 1200,
         height: 630,
         alt: "Satisium UI Documentation",

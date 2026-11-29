@@ -14,6 +14,12 @@
 # next.js
 /.next/
 /out/
+out/
+
+# ai agent scratch
+.kilo/
+.qodo/
+.codex/
 
 # production
 /build

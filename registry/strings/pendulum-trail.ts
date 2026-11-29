@@ -2,17 +2,17 @@ export const pendulumTrailAvatarsDemoString = `
 import PendulumTrail from "@/components/satisium-ui/pendulum-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/1.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/2.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/3.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/4.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/5.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/6.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/7.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/8.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/9.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/10.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/11.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/1.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/2.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/3.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/4.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/5.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/6.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/7.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/8.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/9.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/10.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/11.png",
 ]
 
 export default function PendulumTrailAvatarsDemo() {
@@ -42,17 +42,17 @@ export const pendulumTrailImagesDemoString = `
 import PendulumTrail from "@/components/satisium-ui/pendulum-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/14.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/20.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/21.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/22.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/23.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/24.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/25.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/26.webp",
 ]
 
 export default function PendulumTrailImagesDemo() {

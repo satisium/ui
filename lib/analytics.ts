@@ -2,33 +2,47 @@ import { logger } from "@/lib/logger"
 import posthog from "posthog-js"
 import { hasConsent } from "@/lib/consent-utils"
 
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void
+    dataLayer?: unknown[]
+  }
+}
+
 export async function trackEvent(
   eventName: string,
-  properties?: Record<string, any>,
-  incrementPublicCounter?: "web_copy" | "page_view"
+  properties?: Record<string, unknown>,
+  _incrementPublicCounter?: "web_copy" | "page_view"
 ) {
-  if (incrementPublicCounter) {
-    try {
-      await fetch("/api/telemetry", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          action: incrementPublicCounter,
-          component: properties?.component || properties?.file || "unknown",
-        }),
-        keepalive: true,
-      })
-    } catch (e) {
-      logger.error("Satisium Telemetry Error:", e)
-    }
+  void _incrementPublicCounter
+  if (!hasConsent() || typeof window === "undefined") return
+
+  const posthogKey =
+    process.env.NEXT_PUBLIC_POSTHOG_KEY ||
+    process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
+
+  if (posthogKey) {
+    posthog.capture(eventName, properties)
   }
 
-  if (!hasConsent()) return
+  if (typeof window.gtag === "function") {
+    window.gtag("event", eventName, properties)
+  }
+}
 
-  if (
-    typeof window !== "undefined" &&
-      process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
-  ) {
-    posthog.capture(eventName, properties)
+export function captureException(
+  error: unknown,
+  context?: Record<string, unknown>
+) {
+  logger.error("Captured exception:", error, context)
+
+  if (!hasConsent() || typeof window === "undefined") return
+
+  const posthogKey =
+    process.env.NEXT_PUBLIC_POSTHOG_KEY ||
+    process.env.NEXT_PUBLIC_POSTHOG_PROJECT_TOKEN
+
+  if (posthogKey) {
+    posthog.captureException(error, context)
   }
 }

@@ -1,4 +1,5 @@
 import { IframeBridgeProvider } from "@/components/previewer/iframe-bridge-provider"
+import { PreviewErrorBoundary } from "@/components/previewer/preview-error-boundary"
 import { registry } from "@/registry/index"
 import { notFound } from "next/navigation"
 
@@ -27,7 +28,9 @@ export default async function EmbedPreviewPage(props: {
 
   return (
     <IframeBridgeProvider>
-      <ComponentToRender />
+      <PreviewErrorBoundary resetKey={params.registryKey}>
+        <ComponentToRender />
+      </PreviewErrorBoundary>
     </IframeBridgeProvider>
   )
 }

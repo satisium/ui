@@ -13,6 +13,7 @@ import { CodeFile } from "../code-block/types"
 import { CommandBlock } from "../command-block"
 import { PreviewToolBox } from "./preview-toolbox"
 import { ResizablePlayground, ViewportMode } from "./resizable-playground"
+import { PreviewErrorBoundary } from "./preview-error-boundary"
 import { logger } from "@/lib/logger"
 import { PreviewBackground } from "./preview-background" // ✨ IMPORTED
 
@@ -235,14 +236,16 @@ export function ComponentPreviewer({
                 />
               </div>
             ) : (
-              <ResizablePlayground
-                demos={demos}
-                activeDemoIndex={safeActiveDemoIndex}
-                previewWidth={previewWidth}
-                setPreviewWidth={setPreviewWidth}
-                setViewportMode={setViewportMode}
-                reloadKey={reloadKey}
-              />
+              <PreviewErrorBoundary resetKey={activeDemo.key}>
+                <ResizablePlayground
+                  demos={demos}
+                  activeDemoIndex={safeActiveDemoIndex}
+                  previewWidth={previewWidth}
+                  setPreviewWidth={setPreviewWidth}
+                  setViewportMode={setViewportMode}
+                  reloadKey={reloadKey}
+                />
+              </PreviewErrorBoundary>
             )}
           </motion.div>
 

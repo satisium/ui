@@ -49,8 +49,8 @@ links:
 registryKeys:
   - ${filename}-demo
 media:
-  image: "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/images/${filename}.webp"
-  video: "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/videos/${filename}.mp4"
+  image: "https://assets.satisium.com/ui/previews/components/images/${filename}.webp"
+  video: "https://assets.satisium.com/ui/previews/components/videos/${filename}.mp4"
 ---
 
 ## Install

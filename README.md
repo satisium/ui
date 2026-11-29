@@ -2,7 +2,7 @@
 
 A high-end animated component library for React and Next.js. Built with Tailwind CSS v4, GSAP, Motion, Three.js, and Radix UI. Components are distributed via the shadcn CLI — install exactly what you need with zero runtime lock-in.
 
-Current status: Beta (`3.0.0-beta.61`). APIs may change before stable release.
+Current status: Beta (`3.0.0-beta.62`). APIs may change before stable release.
 
 ## Install a component
 
@@ -54,14 +54,13 @@ Join the Satisium HQ Discord to get help, showcase your projects, and talk desig
 
 [💬 Join the Satisium Discord](https://discord.gg/xQ5cPHmT7)
 
-For bug reports and feature requests, please use [GitHub Issues](https://github.com/satisium/ui/issues). For security vulnerabilities, **Direct Message the Founder on Discord** or email **satisiumhq@gmail.com** (do not open a public issue).
+For bug reports and feature requests, please use [GitHub Issues](https://github.com/satisium/ui/issues). For security vulnerabilities, please follow [SECURITY.md](./SECURITY.md) — email **satisiumhq@gmail.com** or DM the Founder on Discord (do not open a public issue).
 
 ## Contributing
 
-Contributions are welcome. Before opening a PR, please read the following:
+Contributions are welcome. Before opening a PR, please read:
 
 - [CONTRIBUTING.md](./CONTRIBUTING.md) — setup instructions, the component pipeline, and PR checklist
-- [GITHUB_STRATEGY.md](./GITHUB_STRATEGY.md) — branching model, releases, CI/CD, and open-source workflow
 
 ### Contributor setup
 

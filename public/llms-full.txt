@@ -385,20 +385,20 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/12.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/13.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/15.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/9.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/12.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/13.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/14.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/15.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/17.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/18.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/19.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/9.webp
 
 
 ---
@@ -1322,20 +1322,20 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/12.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/13.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/15.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/9.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/12.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/13.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/14.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/15.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/17.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/18.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/19.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/9.webp
 
 
 ---
@@ -1744,20 +1744,20 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/12.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/13.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/15.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/9.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/12.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/13.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/14.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/15.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/17.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/18.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/19.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/9.webp
 
 
 ---
@@ -2227,7 +2227,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -2678,7 +2678,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -3156,7 +3156,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -3485,10 +3485,10 @@ export default function DepthTrail({
 import DepthTrail from "@/registry/ui/depth-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -3515,24 +3515,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/14.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/17.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/18.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/19.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---
@@ -4022,7 +4022,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -4505,7 +4505,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -5198,7 +5198,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -6233,7 +6233,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -7891,7 +7891,7 @@ export default function ExamplePage() {
   return (
     <div className="relative aspect-video w-full max-w-4xl overflow-hidden rounded-xl border">
       <GlassSlices
-        mediaUrl="https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/images/glass-slices.webp"
+        mediaUrl="https://assets.satisium.com/ui/previews/components/images/glass-slices.webp"
         mediaType="image"
         slices={24}
         hoverRadius={0.25}
@@ -7907,8 +7907,8 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/2.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/2.mp4
+- https://assets.satisium.com/ui/demos/components/images/stock/2.webp
+- https://assets.satisium.com/ui/demos/components/videos/2.mp4
 
 
 ---
@@ -8871,10 +8871,10 @@ export default function KaleidoscopeTrail({
 import KaleidoscopeTrail from "@/registry/ui/kaleidoscope-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -8901,24 +8901,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/14.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/17.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/18.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/19.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---
@@ -9245,7 +9245,7 @@ export default function ExamplePage() {
   return (
     <div className="relative aspect-video w-full max-w-4xl overflow-hidden rounded-xl border">
       <LiquidMarble
-        mediaUrl="https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/images/liquid-marble.webp"
+        mediaUrl="https://assets.satisium.com/ui/previews/components/images/liquid-marble.webp"
         mediaType="image"
         hoverRadius={0.3}
         distortionStrength={0.15}
@@ -9261,8 +9261,8 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/2.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/2.mp4
+- https://assets.satisium.com/ui/demos/components/images/stock/2.webp
+- https://assets.satisium.com/ui/demos/components/videos/2.mp4
 
 
 ---
@@ -11261,7 +11261,7 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/\${15
+- https://assets.satisium.com/ui/demos/components/images/stock/\${15
 
 
 ---
@@ -11895,10 +11895,10 @@ export default function PendulumTrail({
 import PendulumTrail from "@/registry/ui/pendulum-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/14.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -11928,24 +11928,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---
@@ -12566,7 +12566,7 @@ export default function ExamplePage() {
   return (
     <div className="relative aspect-video w-full max-w-4xl overflow-hidden rounded-xl border">
       <ProximityGrid
-        mediaUrl="https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/images/proximity-grid.webp"
+        mediaUrl="https://assets.satisium.com/ui/previews/components/images/proximity-grid.webp"
         mediaType="image"
         columns={10}
         rows={5}
@@ -12582,8 +12582,8 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/2.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/2.mp4
+- https://assets.satisium.com/ui/demos/components/images/stock/2.webp
+- https://assets.satisium.com/ui/demos/components/videos/2.mp4
 
 
 ---
@@ -12944,10 +12944,10 @@ export default function ScatterTrail({
 import ScatterTrail from "@/registry/ui/scatter-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/14.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -12977,24 +12977,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---
@@ -13227,10 +13227,10 @@ export default function SlinkyTrail({
 import SlinkyTrail from "@/registry/ui/slinky-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/14.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -13256,24 +13256,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---
@@ -13571,10 +13571,10 @@ export default function SquircleTrail({
 import SquircleTrail from "@/registry/ui/squircle-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/14.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -13603,24 +13603,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---
@@ -14403,7 +14403,7 @@ export default function ExamplePage() {
   return (
     <div className="relative aspect-video w-full max-w-4xl overflow-hidden rounded-xl border">
       <VelocityGrid
-        mediaUrl="https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/images/velocity-grid.webp"
+        mediaUrl="https://assets.satisium.com/ui/previews/components/images/velocity-grid.webp"
         mediaType="image"
         columns={20}
         rows={15}
@@ -14420,8 +14420,8 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/2.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/2.mp4
+- https://assets.satisium.com/ui/demos/components/images/stock/2.webp
+- https://assets.satisium.com/ui/demos/components/videos/2.mp4
 
 
 ---
@@ -14659,7 +14659,7 @@ export default function ExamplePage() {
   return (
     <div className="relative aspect-video w-full max-w-4xl overflow-hidden rounded-xl border">
       <VelocityStrips
-        mediaUrl="https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/previews/components/images/velocity-strips.webp"
+        mediaUrl="https://assets.satisium.com/ui/previews/components/images/velocity-strips.webp"
         mediaType="image"
         slices={20}
         hoverRadius={0.4}
@@ -14675,8 +14675,8 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/2.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/videos/1.mp4
+- https://assets.satisium.com/ui/demos/components/images/stock/2.webp
+- https://assets.satisium.com/ui/demos/components/videos/1.mp4
 
 
 ---
@@ -15019,10 +15019,10 @@ export default function VelocityTrail({
 import VelocityTrail from "@/registry/ui/velocity-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/14.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -15049,24 +15049,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---
@@ -15482,20 +15482,20 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/12.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/13.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/15.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/9.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/12.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/13.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/14.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/15.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/17.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/18.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/19.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/9.webp
 
 
 ---
@@ -16364,10 +16364,10 @@ export default function WindTrail({
 import WindTrail from "@/registry/ui/wind-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/14.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/17.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/18.webp",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/19.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/14.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/17.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/18.webp",
+  "https://assets.satisium.com/ui/demos/components/images/stock/19.webp",
 ]
 
 export default function ExamplePage() {
@@ -16396,24 +16396,24 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/16.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/17.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/18.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/19.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/26.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/20.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/21.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/22.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/23.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/24.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/25.webp
-- https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/20.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/21.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/22.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/23.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/24.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/25.webp
+- https://assets.satisium.com/ui/demos/components/images/stock/26.webp
 
 
 ---

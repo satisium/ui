@@ -5,7 +5,7 @@ import { DepthCarousel } from "@/registry/ui/depth-carousel"
 export default function DepthCarouselDemo() {
   const images = Array.from({ length: 18 }).map(
     (_, i) =>
-      `https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/stock/${15 + i}.webp`
+      `https://assets.satisium.com/ui/demos/components/images/stock/${15 + i}.webp`
   )
 
   return (

@@ -1,17 +1,17 @@
 import KaleidoscopeTrail from "@/registry/ui/kaleidoscope-trail"
 
 const trailImages = [
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/1.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/2.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/3.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/4.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/5.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/6.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/7.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/8.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/9.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/10.png",
-  "https://cdn.jsdelivr.net/gh/satisium/ui-assets@main/v2/in-demo-assets/components/images/avatars/mono/11.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/1.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/2.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/3.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/4.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/5.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/6.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/7.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/8.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/9.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/10.png",
+  "https://assets.satisium.com/ui/demos/components/images/avatars/mono/11.png",
 ]
 
 export default function KaleidoscopeTrailAvatarsDemo() {
