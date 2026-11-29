@@ -8,6 +8,7 @@
     "analyze": "ANALYZE=true pnpm build",
     "gen:headers": "node scripts/gen-headers.mjs",
     "prebuild": "node scripts/gen-headers.mjs",
+    "verify:assets": "node scripts/verify-assets.mjs",
     "build": "node scripts/build-llms.mjs && next build",
     "start": "next start",
     "lint": "eslint",

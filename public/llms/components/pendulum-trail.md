@@ -399,17 +399,17 @@ export default function ExamplePage() {
 
 
 <!-- Synced URLs from registry/strings -->
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.webp
-- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.webp
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/16.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/17.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/18.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/19.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/20.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/21.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/22.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/23.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/24.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/25.png
+- https://assets.satisium.com/ui/demos/components/images/avatars/mono/26.png
 - https://assets.satisium.com/ui/demos/components/images/stock/20.webp
 - https://assets.satisium.com/ui/demos/components/images/stock/21.webp
 - https://assets.satisium.com/ui/demos/components/images/stock/22.webp
