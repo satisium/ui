@@ -44,6 +44,9 @@ const content = [
   "/_next/static/*",
   "  Cache-Control: public, max-age=31536000, immutable",
   "",
+  "https://:project.pages.dev/*",
+  "  X-Robots-Tag: noindex",
+  "",
 ].join("\n");
 
 fs.mkdirSync(path.dirname(outPath), { recursive: true });
