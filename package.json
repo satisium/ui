@@ -19,7 +19,7 @@
     "postinstall": "fumadocs-mdx",
     "typecheck": "fumadocs-mdx && tsc --noEmit",
     "knip": "knip",
-    "test": "node --test scripts/csp.test.mjs",
+    "test": "node --test scripts/csp.test.mjs && node scripts/verify-assets.mjs",
     "registry:public": "npx shadcn build",
     "changeset": "npx changeset",
     "make:doc": "node scripts/create-doc.mjs",
