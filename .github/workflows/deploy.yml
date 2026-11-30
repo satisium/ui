@@ -20,7 +20,7 @@ on:
         default: "preview"
 
 permissions:
-  contents: read
+  contents: write
   deployments: write
 
 jobs:
@@ -35,11 +35,12 @@ jobs:
       pre-deploy-cmd: "node scripts/verify-assets.mjs"
       site-url: "https://ui.satisium.com"
       posthog-key: ${{ vars.NEXT_PUBLIC_POSTHOG_KEY }}
-      posthog-host: "https://us.i.posthog.com"
+      posthog-host: ${{ vars.NEXT_PUBLIC_POSTHOG_HOST || 'https://us.i.posthog.com' }}
       ga-measurement-id: ${{ vars.NEXT_PUBLIC_GA_MEASUREMENT_ID }}
       google-site-verification: ${{ vars.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }}
       bing-site-verification: ${{ vars.NEXT_PUBLIC_BING_SITE_VERIFICATION }}
       sponsor-enabled: ${{ vars.NEXT_PUBLIC_SPONSOR_ENABLED || 'false' }}
+      create-release: true
     secrets:
       cloudflare-account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       cloudflare-api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
