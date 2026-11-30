@@ -1,8 +1,6 @@
 name: CI
 
 on:
-  push:
-    branches: [main]
   pull_request:
     branches: [main]
     types: [opened, edited, synchronize, reopened]
@@ -15,4 +13,4 @@ jobs:
   ci:
     uses: satisium/.github/.github/workflows/ci.yml@v1
     with:
-      run-audit: false
+      run-audit: true
