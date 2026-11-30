@@ -1,5 +1,12 @@
 # ui
 
+## [1.1.0](https://github.com/satisium/ui/compare/v1.0.2...v1.1.0) (2026-11-30)
+
+
+### Features
+
+* **ci:** deploy ui via GitHub Actions Wrangler Direct Upload ([#150](https://github.com/satisium/ui/issues/150)) ([752fb18](https://github.com/satisium/ui/commit/752fb181f7aa5a3f14e0fa847faf0e79a44fb592))
+
 ## [1.0.2](https://github.com/satisium/ui/compare/v1.0.1...v1.0.2) (2026-11-30)
 
 
