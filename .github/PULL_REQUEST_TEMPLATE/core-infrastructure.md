@@ -9,5 +9,5 @@
 - [ ] I updated `package.json` (if new dependencies were added).
 - [ ] I verified the local build succeeds (`pnpm build`).
 - [ ] The iframe previewer (`app/preview/`) and embed routes (`app/embed/`) still function correctly.
-- [ ] Vercel preview deployment built successfully without out-of-memory (OOM) errors.
+- [ ] Cloudflare Pages preview deployment built successfully without out-of-memory (OOM) errors.
 - [ ] If this script changes how the registry works, I verified `public/r/registry.json` is still formatted correctly.

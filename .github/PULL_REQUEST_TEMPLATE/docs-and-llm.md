@@ -9,4 +9,4 @@
 - [ ] If component APIs changed, I ran `pnpm llm` to update the AI context.
 
 ## Preview URL Check
-- [ ] I have reviewed the Vercel preview deployment to ensure the Fumadocs layout didn't break.
+- [ ] I have reviewed the Cloudflare Pages preview deployment to ensure the Fumadocs layout didn't break.
