@@ -1,5 +1,12 @@
 # ui
 
+## [1.0.1](https://github.com/satisium/ui/compare/v1.0.0...v1.0.1) (2026-11-30)
+
+
+### Bug Fixes
+
+* **assets:** switch hero teaser to teaser-v2.mp4 and clean Vercel PR template refs ([#146](https://github.com/satisium/ui/issues/146)) ([351fde3](https://github.com/satisium/ui/commit/351fde3567e4d5d8893292bde0a4b6634d2b277d))
+
 ## 1.0.0 (2026-11-29)
 
 
