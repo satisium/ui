@@ -19,9 +19,10 @@ import {
 } from "../ui/tooltip"
 import { switchThemeWithTransition } from "@/lib/theme-transition"
 import { AUTHOR } from "@/lib/social-links"
+import { env } from "@/lib/env"
 
 export const SidebarFooter = () => {
-  const sponsorEnabled = process.env.NEXT_PUBLIC_SPONSOR_ENABLED === "true"
+  const sponsorEnabled = env.NEXT_PUBLIC_SPONSOR_ENABLED
 
   return (
     <div className="flex w-full flex-col gap-2">

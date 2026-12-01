@@ -13,6 +13,7 @@ import { CSPostHogProvider } from "@/components/analytics-provider"
 import { ConsentProvider } from "@/lib/consent"
 import { ConsentBanner } from "@/components/consent-banner"
 import { Suspense } from "react"
+import { env } from "@/lib/env"
 import { SITE_URL } from "@/lib/config"
 import { ORGANIZATION_SAME_AS, TWITTER_CREATOR } from "@/lib/social-links"
 import PostHogPageView from "@/components/posthog-pageview"
@@ -77,8 +78,8 @@ export const metadata: Metadata = {
   ],
   verification: {
     // We use a conditional check here so TypeScript doesn't complain about undefined values
-    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
-      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+    other: env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
       : undefined,
   },
   openGraph: {

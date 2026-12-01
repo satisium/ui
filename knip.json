@@ -2,7 +2,9 @@
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "entry": [
     "app/**/*.{ts,tsx}",
-    "scripts/**/*.{mjs,ts}"
+    "scripts/**/*.{mjs,ts}",
+    "__tests__/**/*.test.ts",
+    "vitest.config.ts"
   ],
   "project": [
     "app/**/*.{ts,tsx}",

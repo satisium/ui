@@ -5,24 +5,18 @@ import posthog from "posthog-js"
 import { PostHogProvider } from "posthog-js/react"
 import { useEffect } from "react"
 import { useConsent } from "@/lib/consent"
-
-const isProductionEnv =
-  process.env.NODE_ENV === "production" &&
-  (!process.env.NEXT_PUBLIC_APP_ENV ||
-    process.env.NEXT_PUBLIC_APP_ENV === "production") &&
-  (!process.env.NEXT_PUBLIC_CF_PAGES_BRANCH ||
-    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH === "main")
+import { isAnalyticsEnabled } from "@/lib/analytics"
+import { env } from "@/lib/env"
 
 export function CSPostHogProvider({ children }: { children: React.ReactNode }) {
   const { status } = useConsent()
 
   useEffect(() => {
-    const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY
+    const posthogKey = env.NEXT_PUBLIC_POSTHOG_KEY
 
-    if (status === "accepted" && isProductionEnv && posthogKey) {
+    if (status === "accepted" && isAnalyticsEnabled() && posthogKey) {
       posthog.init(posthogKey, {
-        api_host:
-          process.env.NEXT_PUBLIC_POSTHOG_HOST || "https://us.i.posthog.com",
+        api_host: env.NEXT_PUBLIC_POSTHOG_HOST,
         ui_host: "https://us.posthog.com",
         capture_pageview: false,
         capture_pageleave: true,

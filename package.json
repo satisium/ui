@@ -20,7 +20,8 @@
     "typecheck": "fumadocs-mdx && tsc --noEmit",
     "knip": "knip",
     "doctor:invariants": "node scripts/doctor-invariants.mjs",
-    "test": "node --test scripts/csp.test.mjs && node scripts/verify-assets.mjs",
+    "test": "node --test scripts/csp.test.mjs && vitest run",
+    "prepare": "lefthook install",
     "registry:public": "npx shadcn build",
     "changeset": "npx changeset",
     "make:doc": "node scripts/create-doc.mjs",
@@ -74,12 +75,14 @@
     "eslint": "9.39.5",
     "eslint-config-next": "16.3.0",
     "knip": "^6.49.0",
+    "lefthook": "^2.2.4",
     "postcss": "^8",
     "prettier": "^3.9.5",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "shadcn": "^4.1.2",
     "tailwindcss": "^4.3.3",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@10.12.4+sha512.5ea8b0deed94ed68691c9bad4c955492705c5eeb8a87ef86bc62c74a26b037b08ff9570f108b2e4dbd1dd1a9186fea925e527f141c648e85af45631074680184",
   "pnpm": {

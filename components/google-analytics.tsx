@@ -3,17 +3,13 @@
 import { GoogleAnalytics as NextGA } from "@next/third-parties/google"
 import { useEffect } from "react"
 import { useConsent } from "@/lib/consent"
-
-const isProductionEnv =
-  process.env.NODE_ENV === "production" &&
-  (!process.env.NEXT_PUBLIC_APP_ENV ||
-    process.env.NEXT_PUBLIC_APP_ENV === "production") &&
-  (!process.env.NEXT_PUBLIC_CF_PAGES_BRANCH ||
-    process.env.NEXT_PUBLIC_CF_PAGES_BRANCH === "main")
+import { isAnalyticsEnabled } from "@/lib/analytics"
+import { env } from "@/lib/env"
 
 export function GoogleAnalytics() {
   const { status } = useConsent()
-  const gaId = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+  const gaId = env.NEXT_PUBLIC_GA_MEASUREMENT_ID
+  const analyticsEnabled = isAnalyticsEnabled()
 
   useEffect(() => {
     if (typeof window === "undefined") return
@@ -33,7 +29,7 @@ export function GoogleAnalytics() {
       ad_personalization: "denied",
     })
 
-    if (status === "accepted" && isProductionEnv) {
+    if (status === "accepted" && analyticsEnabled) {
       window.gtag("consent", "update", {
         analytics_storage: "granted",
         ad_storage: "denied",
@@ -41,9 +37,9 @@ export function GoogleAnalytics() {
         ad_personalization: "denied",
       })
     }
-  }, [status])
+  }, [status, analyticsEnabled])
 
-  if (status !== "accepted" || !isProductionEnv || !gaId) return null
+  if (status !== "accepted" || !analyticsEnabled || !gaId) return null
 
   return <NextGA gaId={gaId} />
 }
