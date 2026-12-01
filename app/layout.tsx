@@ -76,7 +76,6 @@ export const metadata: Metadata = {
     "satisium ui",
   ],
   verification: {
-    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION,
     // We use a conditional check here so TypeScript doesn't complain about undefined values
     other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
       ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }

@@ -1,6 +1,13 @@
 "use client"
 
-import { createContext, useContext, useEffect, useState } from "react"
+import {
+  createContext,
+  useCallback,
+  useContext,
+  useMemo,
+  useSyncExternalStore,
+} from "react"
+import { logger } from "@/lib/logger"
 
 type ConsentStatus = "pending" | "accepted" | "declined"
 
@@ -16,39 +23,85 @@ const ConsentContext = createContext<ConsentContextValue | null>(null)
 
 export const CONSENT_KEY = "satisium-analytics-consent"
 
-export function ConsentProvider({ children }: { children: React.ReactNode }) {
-  const [status, setStatus] = useState<ConsentStatus>("pending")
-  const [isInitialized, setIsInitialized] = useState(false)
-
-  useEffect(() => {
+function getStoredConsent(): ConsentStatus {
+  if (typeof window === "undefined") return "pending"
+  try {
     const stored = localStorage.getItem(CONSENT_KEY)
-    if (stored === "accepted") setStatus("accepted")
-    else if (stored === "declined") setStatus("declined")
+    if (stored === "accepted") return "accepted"
+    if (stored === "declined") return "declined"
+  } catch (e) {
+    logger.error("Failed to read consent from localStorage", e)
+  }
+  return "pending"
+}
 
-    setIsInitialized(true)
+const consentListeners = new Set<() => void>()
+
+function subscribeConsent(callback: () => void) {
+  consentListeners.add(callback)
+  const onStorage = (e: StorageEvent) => {
+    if (e.key === CONSENT_KEY || e.key === null) callback()
+  }
+  window.addEventListener("storage", onStorage)
+  return () => {
+    consentListeners.delete(callback)
+    window.removeEventListener("storage", onStorage)
+  }
+}
+
+function notifyConsentListeners() {
+  for (const listener of consentListeners) {
+    listener()
+  }
+}
+
+export function ConsentProvider({ children }: { children: React.ReactNode }) {
+  const isInitialized = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  )
+
+  const status = useSyncExternalStore<ConsentStatus>(
+    subscribeConsent,
+    getStoredConsent,
+    () => "pending"
+  )
+
+  const accept = useCallback(() => {
+    try {
+      localStorage.setItem(CONSENT_KEY, "accepted")
+    } catch (e) {
+      logger.error("Failed to write consent to localStorage", e)
+    }
+    notifyConsentListeners()
   }, [])
 
-  const accept = () => {
-    localStorage.setItem(CONSENT_KEY, "accepted")
-    setStatus("accepted")
-  }
+  const decline = useCallback(() => {
+    try {
+      localStorage.setItem(CONSENT_KEY, "declined")
+    } catch (e) {
+      logger.error("Failed to write consent to localStorage", e)
+    }
+    notifyConsentListeners()
+  }, [])
 
-  const decline = () => {
-    localStorage.setItem(CONSENT_KEY, "declined")
-    setStatus("declined")
-  }
+  const reset = useCallback(() => {
+    try {
+      localStorage.removeItem(CONSENT_KEY)
+    } catch (e) {
+      logger.error("Failed to remove consent from localStorage", e)
+    }
+    notifyConsentListeners()
+  }, [])
 
-  const reset = () => {
-    localStorage.removeItem(CONSENT_KEY)
-    setStatus("pending")
-  }
+  const value = useMemo(
+    () => ({ status, isInitialized, accept, decline, reset }),
+    [status, isInitialized, accept, decline, reset]
+  )
 
   return (
-    <ConsentContext.Provider
-      value={{ status, isInitialized, accept, decline, reset }}
-    >
-      {children}
-    </ConsentContext.Provider>
+    <ConsentContext.Provider value={value}>{children}</ConsentContext.Provider>
   )
 }
 
