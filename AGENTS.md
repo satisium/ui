@@ -17,3 +17,10 @@
 - All preview/demo media assets live on `https://assets.satisium.com/ui/` (`previews/` and `demos/`).
 - Always wrap live component previews in `<PreviewErrorBoundary>`.
 - Analytics (PostHog & GA4 Consent Mode v2) must remain gated on explicit user consent and production environment checks.
+
+## Git & Release Protocol
+
+- **Branches:** `<type>/<kebab-case-slug>` (`feat/`, `fix/`, `chore/`, `docs/`, `refactor/`). Never commit or push directly to `main`.
+- **PR Titles:** Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `!:`), validated by CI.
+- **Merges:** Squash-only merges (`PR_TITLE`, blank commit body) with automatic branch deletion.
+- **Releases:** Atomic build-injected SemVer via `satisium/.github` `deploy-pages.yml@v1` (`NEXT_PUBLIC_APP_VERSION` injected before `pnpm build`; GitHub Release sealed only after Cloudflare Direct Upload succeeds).
