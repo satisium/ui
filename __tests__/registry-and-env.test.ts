@@ -2,7 +2,9 @@ import fs from "node:fs"
 import path from "node:path"
 import ts from "typescript"
 import { describe, expect, it, vi } from "vitest"
+import posthog from "posthog-js"
 import { isAnalyticsEnabled, trackEvent } from "@/lib/analytics"
+import * as consentUtils from "@/lib/consent-utils"
 import { env } from "@/lib/env"
 
 const ROOT = path.resolve(__dirname, "..")
@@ -107,9 +109,20 @@ describe("env & analytics gates", () => {
     expect(isAnalyticsEnabled("production", undefined, "main")).toBe(true)
   })
 
-  it("trackEvent is a safe no-op without window/consent/prod", async () => {
-    const spy = vi.fn()
-    await expect(trackEvent("test_event", { ok: true })).resolves.toBeUndefined()
-    expect(spy).not.toHaveBeenCalled()
+  it("trackEvent does not dispatch to gtag or posthog when isAnalyticsEnabled() is false even with consent", async () => {
+    const consentSpy = vi.spyOn(consentUtils, "hasConsent").mockReturnValue(true)
+    const gtagSpy = vi.fn()
+    const captureSpy = vi.spyOn(posthog, "capture")
+    vi.stubGlobal("window", { gtag: gtagSpy })
+
+    try {
+      await trackEvent("test_event", { ok: true })
+      expect(gtagSpy).not.toHaveBeenCalled()
+      expect(captureSpy).not.toHaveBeenCalled()
+    } finally {
+      consentSpy.mockRestore()
+      captureSpy.mockRestore()
+      vi.unstubAllGlobals()
+    }
   })
 })
