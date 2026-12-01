@@ -9,6 +9,17 @@ declare global {
   }
 }
 
+export function isAnalyticsEnabled(
+  nodeEnv: string | undefined = process.env.NODE_ENV,
+  appEnv: string | undefined = process.env.NEXT_PUBLIC_APP_ENV,
+  cfPagesBranch: string | undefined = process.env.NEXT_PUBLIC_CF_PAGES_BRANCH
+): boolean {
+  if (nodeEnv !== "production") return false
+  if (cfPagesBranch && cfPagesBranch !== "main") return false
+  if (appEnv && appEnv !== "production") return false
+  return cfPagesBranch === "main" || appEnv === "production"
+}
+
 export async function trackEvent(
   eventName: string,
   properties?: Record<string, unknown>,
