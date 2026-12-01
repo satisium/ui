@@ -5,6 +5,7 @@ import { getGithubLastEdit } from "fumadocs-core/content/github"
 import { registry } from "@/registry/index"
 import type { DemoData } from "@/components/previewer/component-preview"
 import { SITE_URL } from "@/lib/config"
+import { env } from "@/lib/env"
 
 const LAST_EDIT_CACHE = new Map<string, { timestamp: number; value: string | null }>()
 const CACHE_TTL = 5 * 60 * 1000
@@ -21,9 +22,9 @@ export const getLastModifiedTime = cache(async (
     return cached.value
   }
 
-  const token = process.env.GIT_TOKEN || process.env.GITHUB_TOKEN
+  const token = env.GIT_TOKEN || env.GITHUB_TOKEN
 
-  if (process.env.NODE_ENV === "development" || !token) {
+  if (env.NODE_ENV === "development" || !token) {
     return null
   }
 

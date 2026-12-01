@@ -16,6 +16,20 @@ const eslintConfig = defineConfig([
       "prefer-const": "warn",
     },
   },
+  {
+    files: ["app/**/*.{ts,tsx,js,mjs}", "components/**/*.{ts,tsx,js,mjs}", "lib/**/*.{ts,tsx,js,mjs}"],
+    ignores: ["lib/env.ts", "lib/csp.mjs"],
+    rules: {
+      "no-restricted-properties": [
+        "error",
+        {
+          object: "process",
+          property: "env",
+          message: "Use validated `env` from @/lib/env instead of raw process.env.",
+        },
+      ],
+    },
+  },
   // Override default ignores of eslint-config-next.
   globalIgnores([
     // Default ignores of eslint-config-next:

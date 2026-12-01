@@ -17,7 +17,7 @@ export function IframeBridgeProvider({
   useEffect(() => {
     const handleMessage = (event: MessageEvent) => {
       // Security Check: Ensure message comes from our own origin
-      // if (event.origin !== window.location.origin) return
+      if (event.origin !== window.location.origin) return
 
       if (event.data?.type === "SATISIUM_RELOAD_ANIMATION") {
         setReloadKey((prev) => prev + 1)

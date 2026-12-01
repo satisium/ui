@@ -1,6 +1,7 @@
 import { logger } from "@/lib/logger"
 import posthog from "posthog-js"
 import { hasConsent } from "@/lib/consent-utils"
+import { env } from "@/lib/env"
 
 declare global {
   interface Window {
@@ -10,9 +11,9 @@ declare global {
 }
 
 export function isAnalyticsEnabled(
-  nodeEnv: string | undefined = process.env.NODE_ENV,
-  appEnv: string | undefined = process.env.NEXT_PUBLIC_APP_ENV,
-  cfPagesBranch: string | undefined = process.env.NEXT_PUBLIC_CF_PAGES_BRANCH
+  nodeEnv: string | undefined = env.NODE_ENV,
+  appEnv: string | undefined = env.NEXT_PUBLIC_APP_ENV,
+  cfPagesBranch: string | undefined = env.NEXT_PUBLIC_CF_PAGES_BRANCH
 ): boolean {
   if (nodeEnv !== "production") return false
   if (cfPagesBranch && cfPagesBranch !== "main") return false
@@ -26,9 +27,11 @@ export async function trackEvent(
   _incrementPublicCounter?: "web_copy" | "page_view"
 ) {
   void _incrementPublicCounter
-  if (!hasConsent() || typeof window === "undefined") return
+  if (!isAnalyticsEnabled() || !hasConsent() || typeof window === "undefined") {
+    return
+  }
 
-  const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY
+  const posthogKey = env.NEXT_PUBLIC_POSTHOG_KEY
 
   if (posthogKey) {
     posthog.capture(eventName, properties)
@@ -45,9 +48,11 @@ export function captureException(
 ) {
   logger.error("Captured exception:", error, context)
 
-  if (!hasConsent() || typeof window === "undefined") return
+  if (!isAnalyticsEnabled() || !hasConsent() || typeof window === "undefined") {
+    return
+  }
 
-  const posthogKey = process.env.NEXT_PUBLIC_POSTHOG_KEY
+  const posthogKey = env.NEXT_PUBLIC_POSTHOG_KEY
 
   if (posthogKey) {
     posthog.captureException(error, context)

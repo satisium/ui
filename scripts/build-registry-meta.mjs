@@ -1,68 +1,73 @@
-import fs from "fs"
-import path from "path"
-import { fileURLToPath } from "url"
+import fs from "node:fs"
+import path from "node:path"
+import { fileURLToPath } from "node:url"
+import ts from "typescript"
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.join(__dirname, "..")
 
 const REGISTRY_FILE = path.join(ROOT, "registry/index.ts")
 const META_FILE = path.join(ROOT, "registry/meta.ts")
+const META_FIELDS = new Set([
+  "name",
+  "type",
+  "renderMode",
+  "previewUrl",
+  "installCommand",
+  "mediaUrl",
+])
 
-function extractString(body, fieldName) {
-  const escaped = fieldName.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
-  const regex = new RegExp(`${escaped}\\s*:\\s*["']([^"']*)["']`, "m")
-  const match = body.match(regex)
-  return match ? match[1] : undefined
+function getPropertyKeyName(nameNode) {
+  if (ts.isIdentifier(nameNode) || ts.isStringLiteral(nameNode)) {
+    return nameNode.text
+  }
+  return undefined
 }
 
-function parseRegistryEntries(text) {
+function parseRegistryEntriesAst(sourceText) {
+  const sourceFile = ts.createSourceFile(
+    REGISTRY_FILE,
+    sourceText,
+    ts.ScriptTarget.Latest,
+    true
+  )
   const entries = []
-  const entryRegex = /"([^"]+)":\s*\{/g
-  let match
 
-  while ((match = entryRegex.exec(text)) !== null) {
-    const slug = match[1]
-    const startIndex = match.index + match[0].length - 1
-
-    let depth = 0
-    let i = startIndex
-    while (i < text.length) {
-      if (text[i] === "{") depth++
-      else if (text[i] === "}") depth--
-      if (depth === 0) {
-        const body = text.slice(startIndex + 1, i)
-        entries.push({ slug, body })
-        break
+  for (const stmt of sourceFile.statements) {
+    if (!ts.isVariableStatement(stmt)) continue
+    for (const decl of stmt.declarationList.declarations) {
+      if (
+        !ts.isIdentifier(decl.name) ||
+        decl.name.text !== "registry" ||
+        !decl.initializer ||
+        !ts.isObjectLiteralExpression(decl.initializer)
+      ) {
+        continue
       }
-      i++
+
+      for (const prop of decl.initializer.properties) {
+        if (!ts.isPropertyAssignment(prop)) continue
+        const slug = getPropertyKeyName(prop.name)
+        if (!slug || !ts.isObjectLiteralExpression(prop.initializer)) continue
+
+        const meta = {}
+        for (const itemProp of prop.initializer.properties) {
+          if (!ts.isPropertyAssignment(itemProp)) continue
+          const field = getPropertyKeyName(itemProp.name)
+          if (!field || !META_FIELDS.has(field)) continue
+          if (
+            ts.isStringLiteral(itemProp.initializer) ||
+            ts.isNoSubstitutionTemplateLiteral(itemProp.initializer)
+          ) {
+            meta[field] = itemProp.initializer.text
+          }
+        }
+        entries.push({ slug, meta })
+      }
     }
   }
 
   return entries
-}
-
-function parseEntryBody(body) {
-  const result = {}
-
-  const name = extractString(body, "name")
-  if (name) result.name = name
-
-  const type = extractString(body, "type")
-  if (type) result.type = type
-
-  const renderMode = extractString(body, "renderMode")
-  if (renderMode) result.renderMode = renderMode
-
-  const previewUrl = extractString(body, "previewUrl")
-  if (previewUrl) result.previewUrl = previewUrl
-
-  const installCommand = extractString(body, "installCommand")
-  if (installCommand) result.installCommand = installCommand
-
-  const mediaUrl = extractString(body, "mediaUrl")
-  if (mediaUrl) result.mediaUrl = mediaUrl
-
-  return result
 }
 
 function generateMetaTs(entries) {
@@ -88,19 +93,22 @@ function generateMetaTs(entries) {
     `export const registryMeta: Record<string, RegistryMetaItem> = {`,
   ]
 
-  for (const entry of entries) {
-    const meta = parseEntryBody(entry.body)
+  for (const { slug, meta } of entries) {
     if (!meta.name) continue
 
-    lines.push(`  "${entry.slug}": {`)
-
-    if (meta.name) lines.push(`    name: "${meta.name}",`)
-    if (meta.type) lines.push(`    type: "${meta.type}",`)
-    if (meta.renderMode) lines.push(`    renderMode: "${meta.renderMode}",`)
-    if (meta.previewUrl) lines.push(`    previewUrl: "${meta.previewUrl}",`)
-    if (meta.installCommand) lines.push(`    installCommand: "${meta.installCommand}",`)
-    if (meta.mediaUrl) lines.push(`    mediaUrl: "${meta.mediaUrl}",`)
-
+    lines.push(`  ${JSON.stringify(slug)}: {`)
+    for (const field of [
+      "name",
+      "type",
+      "renderMode",
+      "previewUrl",
+      "installCommand",
+      "mediaUrl",
+    ]) {
+      if (meta[field]) {
+        lines.push(`    ${field}: ${JSON.stringify(meta[field])},`)
+      }
+    }
     lines.push(`  },`)
     lines.push(``)
   }
@@ -115,12 +123,11 @@ function main() {
   console.log(`Reading ${REGISTRY_FILE}...`)
   const text = fs.readFileSync(REGISTRY_FILE, "utf-8")
 
-  console.log(`Parsing registry entries...`)
-  const entries = parseRegistryEntries(text)
+  console.log(`Parsing registry entries via TypeScript AST...`)
+  const entries = parseRegistryEntriesAst(text)
   console.log(`Found ${entries.length} entries`)
 
   const metaTs = generateMetaTs(entries)
-
   fs.writeFileSync(META_FILE, metaTs, "utf-8")
   console.log(`✅ Written ${META_FILE}`)
 }
