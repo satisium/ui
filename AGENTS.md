@@ -7,10 +7,10 @@
 
 ## Key Commands
 - `pnpm install` — Install dependencies.
+- `pnpm lint && pnpm typecheck && pnpm knip && pnpm test && pnpm build && pnpm doctor:invariants` — Full CI verification (Zero-Key Boot compatible).
 - `node scripts/gen-headers.mjs` — Regenerate `public/_headers` from `lib/csp.mjs`.
 - `pnpm registry:public` — Rebuild `public/r/*.json` registry files.
 - `node scripts/build-llms.mjs` — Rebuild `public/llms.txt` and `public/llms-full.txt`.
-- `pnpm lint && pnpm typecheck && pnpm build` — Full local verification (Zero-Key Boot compatible).
 
 ## Guardrails
 - Never commit secrets or `.env.local`.

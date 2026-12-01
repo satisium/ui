@@ -2,7 +2,7 @@
 
 A high-end animated component library for React and Next.js. Built with Tailwind CSS v4, GSAP, Motion, Three.js, and Radix UI. Components are distributed via the shadcn CLI — install exactly what you need with zero runtime lock-in.
 
-Current status: Beta (`3.0.0-beta.62`). APIs may change before stable release.
+Current releases are published on [GitHub Releases](https://github.com/satisium/ui/releases) (`package.json` `1.1.0`). APIs may evolve across minor releases.
 
 ## Install a component
 
