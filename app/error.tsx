@@ -1,8 +1,7 @@
 "use client"
 
 import { useEffect } from "react"
-import { usePostHog } from "posthog-js/react"
-import { useConsent } from "@/lib/consent"
+import { trackEvent } from "@/lib/analytics"
 
 interface AppErrorProps {
   error: Error & { digest?: string }
@@ -10,17 +9,12 @@ interface AppErrorProps {
 }
 
 export default function Error({ error, reset }: AppErrorProps) {
-  const posthog = usePostHog()
-  const { status } = useConsent()
-
   useEffect(() => {
-    if (posthog && status === "accepted") {
-      posthog.capture("client_error", {
-        message: error.message,
-        digest: error.digest,
-      })
-    }
-  }, [error, posthog, status])
+    void trackEvent("client_error", {
+      message: error.message,
+      digest: error.digest,
+    })
+  }, [error])
 
   return (
     <div className="flex min-h-screen flex-col items-center justify-center gap-4 bg-zinc-50 px-4 text-center dark:bg-zinc-950">

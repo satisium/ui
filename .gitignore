@@ -19,7 +19,7 @@ out/
 # ai agent scratch
 .kilo/
 .qodo/
-.codex/
+.codex
 
 # production
 /build

@@ -4,10 +4,11 @@
 
 | Version | Supported |
 | ------- | --------- |
-| 1.1.x   | ✅ Yes    |
+| 1.2.x   | ✅ Yes    |
+| 1.1.x   | ❌ No     |
 | 1.0.x   | ❌ No     |
 
-_Note: Security patches are actively applied to the current `1.x` (`1.1.x`) release line._
+_Note: Security patches are actively applied to the current `1.x` (`1.2.x`) release line._
 
 ## Reporting a Vulnerability
 

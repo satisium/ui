@@ -1,8 +1,7 @@
 "use client"
 
 import { useEffect } from "react"
-import { usePostHog } from "posthog-js/react"
-import { hasConsent } from "@/lib/consent-utils"
+import { trackEvent } from "@/lib/analytics"
 
 interface RootErrorProps {
   error: Error & { digest?: string }
@@ -10,16 +9,12 @@ interface RootErrorProps {
 }
 
 export default function GlobalError({ error, reset }: RootErrorProps) {
-  const posthog = usePostHog()
-
   useEffect(() => {
-    if (posthog && hasConsent()) {
-      posthog.capture("client_error", {
-        message: error.message,
-        digest: error.digest,
-      })
-    }
-  }, [error, posthog])
+    void trackEvent("client_error", {
+      message: error.message,
+      digest: error.digest,
+    })
+  }, [error])
 
   return (
     <html lang="en" suppressHydrationWarning>
