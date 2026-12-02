@@ -27,7 +27,6 @@
 | `NEXT_PUBLIC_POSTHOG_KEY` | Set (project key) | Unset / ignored | Gated by consent & `isProductionEnv`. |
 | `NEXT_PUBLIC_POSTHOG_HOST` | `https://us.i.posthog.com` | `https://us.i.posthog.com` | Direct Gear 1 PostHog endpoint. |
 | `NEXT_PUBLIC_GA_MEASUREMENT_ID` | Set (`G-...`) | Unset / ignored | GA4 Consent Mode v2 (`denied` by default). |
-| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Set (optional) | Unset | Google Search Console verification tag. |
 | `NEXT_PUBLIC_BING_SITE_VERIFICATION` | Set (optional) | Unset | Bing Webmaster verification tag. |
 | `GIT_TOKEN` | Set (optional) | Unset | Optional GitHub token for doc last-modified dates; skipped if unset. |
 | `NEXT_PUBLIC_SPONSOR_ENABLED` | `false` | `false` | Enables sidebar sponsor slot when `"true"`. |
