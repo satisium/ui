@@ -1,5 +1,5 @@
 name: 🔧 Task / Improvement
-description: Request changes, fixes, or improvements to an existing component or area (e.g., update this UI to that, tweak these things)
+description: Request changes, fixes, or improvements to an existing component or area (e.g., update this UI to that, refine these things)
 title: "chore([scope]): brief description"
 labels: ["type: improvement", "enhancement"]
 body:

@@ -4,11 +4,10 @@
 
 | Version | Supported |
 | ------- | --------- |
-| 3.x     | ✅ Yes    |
-| 2.x     | ❌ No     |
-| 1.x     | ❌ No     |
+| 1.1.x   | ✅ Yes    |
+| 1.0.x   | ❌ No     |
 
-_Note: Satisium UI v3 is currently in Beta. Security patches will be actively applied to the beta track._
+_Note: Security patches are actively applied to the current `1.x` (`1.1.x`) release line._
 
 ## Reporting a Vulnerability
 
