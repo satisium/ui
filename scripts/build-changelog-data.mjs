@@ -1,41 +1,61 @@
-import fs from "fs"
-import path from "path"
-import { fileURLToPath } from "url"
+import fs from "node:fs"
+import path from "node:path"
+import { fileURLToPath, pathToFileURL } from "node:url"
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.join(__dirname, "..")
-const CHANGESET_DIR = path.join(ROOT, ".changeset")
+const CHANGELOG_PATH = path.join(ROOT, "CHANGELOG.md")
 
-function buildMarkdown(changesets, version) {
-  const lines = []
-  lines.push(`## ${version}`)
-  lines.push("")
+const RELEASE_HEADING_RE =
+  /^##\s+(?:\[([^\]]+)\]\([^)]+\)|([0-9]+\.[0-9]+\.[0-9]+[^\s]*))\s*(?:\(([^)]+)\))?/
 
-  const seen = new Set()
-  for (const cs of changesets) {
-    const filePath = path.join(CHANGESET_DIR, `${cs.name}.md`)
-    if (!fs.existsSync(filePath)) continue
+export function parseChangelog(markdown) {
+  const lines = markdown.split(/\r?\n/)
+  const releases = []
+  let current = null
 
-    const text = fs.readFileSync(filePath, "utf-8").trim()
-    const firstLine = text.split("\n")[0].trim()
-    if (!firstLine || seen.has(firstLine)) continue
-    seen.add(firstLine)
+  for (const line of lines) {
+    const match = line.match(RELEASE_HEADING_RE)
+    if (match) {
+      if (current) {
+        current.body = current.lines.join("\n").trim()
+        delete current.lines
+        releases.push(current)
+      }
+      current = {
+        version: match[1] ?? match[2],
+        date: match[3] ?? null,
+        lines: [],
+      }
+      continue
+    }
 
-    lines.push(`- ${firstLine}`)
+    if (current) {
+      current.lines.push(line)
+    }
   }
 
-  if (lines.length <= 2) {
-    lines.push("- No user-facing changes in this release.")
+  if (current) {
+    current.body = current.lines.join("\n").trim()
+    delete current.lines
+    releases.push(current)
   }
 
-  lines.push("")
-  return lines.join("\n")
+  return releases
 }
 
-export async function getReleaseLine(changesets, version) {
-  return buildMarkdown(changesets, version)
+export function loadChangelogData(changelogPath = CHANGELOG_PATH) {
+  if (!fs.existsSync(changelogPath)) {
+    return []
+  }
+  const content = fs.readFileSync(changelogPath, "utf8")
+  return parseChangelog(content)
 }
 
-export async function getDependencyReleaseLine(changesets) {
-  return ""
+if (
+  process.argv[1] &&
+  import.meta.url === pathToFileURL(process.argv[1]).href
+) {
+  const releases = loadChangelogData()
+  console.log(`Parsed ${releases.length} releases from CHANGELOG.md`)
 }

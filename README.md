@@ -36,7 +36,6 @@ Open [http://localhost:3000](http://localhost:3000) to explore the docs site.
 - Radix UI
 - shadcn/ui
 - Fumadocs
-- Changesets
 - pnpm
 
 ## Prerequisites
