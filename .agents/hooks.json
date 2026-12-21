@@ -1,0 +1,23 @@
+{
+  "satisium-design-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "edit_file|write_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/design-pre-tool.mjs",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/design-stop.mjs",
+        "timeout": 30
+      }
+    ]
+  }
+}
