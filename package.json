@@ -25,7 +25,9 @@
     "registry:public": "npx shadcn build",
     "make:doc": "node scripts/create-doc.mjs",
     "llm": "node scripts/build-llms.mjs",
-    "build:registry:meta": "node scripts/build-registry-meta.mjs"
+    "build:registry:meta": "node scripts/build-registry-meta.mjs",
+    "verify:design": "node scripts/check-design-contract.mjs --warn",
+    "verify:design:fast": "node scripts/check-design-contract.mjs --changed --warn"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
