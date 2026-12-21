@@ -21,3 +21,9 @@
 - Branch off `main` (`feat/`, `fix/`, `chore/`, `docs/`, `refactor/`). Never commit or push directly to `main`.
 - Use Conventional PR titles (`feat:`, `fix:`, `chore:`, `docs:`, `refactor:`, `!:`), squash-only merges (`PR_TITLE`, blank body), and automatic branch deletion.
 - Releases use build-injected SemVer only: `deploy-pages.yml@v1` computes SemVer from merged PR titles and seals GitHub Releases after Cloudflare Direct Upload (never add manual release/changelog tools).
+
+## AI Session & Issue-Linkage Protocol
+
+- **PR Issue Linkage (CI-enforced):** Every PR body must include `Closes #N`, `Fixes #N`, or `Refs #N` (or apply the `no-issue` label for standalone maintenance).
+- **Model / Effort Gate:** Before each new slice, recommend switching thinking effort (`Low` for git/docs/verification, `Medium` for bounded refactors, `High` for architecture/debugging).
+- **Session Receipt:** After merging a slice, print a 5-line receipt: Merged PR, Key Changes, Verification, Next Step, and Recommended Effort.
